@@ -1,11 +1,8 @@
 {
-  "rewrites":[
-     {
-        "source":"/api/:path*",
-        "description":"https://todo-backend-gray-nine.vercel.app/api/:path*"
-     }
-
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://todo-backend-gray-nine.vercel.app/api/:path*"
+    }
   ]
-
-
 }
